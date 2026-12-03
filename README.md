@@ -1,8 +1,5 @@
 # Worksheet 2 - Tiny OS
 
-Name: ____________  
-Student ID: ____________
-
 This repo has both parts of Worksheet 2. In Part 1 I made a very small operating system that boots on its own (in the QEMU emulator), calls C code from assembler and writes to the screen. In Part 2 I added keyboard input with interrupts, an input buffer and a small terminal.
 
 ## Repository layout
